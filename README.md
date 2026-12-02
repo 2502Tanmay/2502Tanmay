@@ -67,6 +67,8 @@ Spring Boot REST and STOMP WebSockets behind **JWT auth**, with doctor / nurse /
 
 Smaller pieces from the Prodigy InfoTech web-development track — each one a single self-contained page.
 
+**Live demos:** [WD_01](https://2502tanmay.github.io/PRODIGY_WD_01/) · [WD_02](https://2502tanmay.github.io/PRODIGY_WD_02/) · [WD_03](https://2502tanmay.github.io/PRODIGY_WD_03/) · [WD_04](https://2502tanmay.github.io/PRODIGY_WD_04/) · [WD_05](https://2502tanmay.github.io/PRODIGY_WD_05/)
+
 | Repo | What's inside |
 | :-- | :-- |
 | **[PRODIGY_WD_05](https://github.com/2502Tanmay/PRODIGY_WD_05)** | Weather app — city search and browser geolocation, live conditions from the OpenWeatherMap API |
