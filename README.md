@@ -75,22 +75,17 @@ Smaller pieces from the Prodigy InfoTech web-development track — each one a si
 | **[PRODIGY_WD_02](https://github.com/2502Tanmay/PRODIGY_WD_02)** | Stopwatch with lap times, start/stop/reset and a light–dark toggle |
 | **[PRODIGY_WD_01](https://github.com/2502Tanmay/PRODIGY_WD_01)** | Landing page with a fixed, scroll-aware navigation bar |
 
-## 📈 By the numbers
+## 🎯 What I'm aiming at
 
-<div align="center">
+Full-stack engineering work where the software touches something real — a vehicle on the road, a patient's vitals arriving live. That's the thread running through both featured projects, and it's where I want to keep building.
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=2502Tanmay&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true" alt="GitHub stats" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=2502Tanmay&layout=compact&hide_border=true&theme=tokyonight&langs_count=6" alt="Top languages" />
-
-</div>
+If you're hiring for an internship, or want to collaborate on something in that space, my inbox is open.
 
 ---
 
 <div align="center">
 
 **Let's build something.**
-
-I'm open to internships, collaborations and interesting problems.
 
 <a href="mailto:tanmayb2502@gmail.com"><img src="https://img.shields.io/badge/Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
 
